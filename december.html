@@ -1,0 +1,123 @@
+# HTML & CSS Project — Monthly Celebration Calendar Website (Revised)
+
+## Objective
+Create a simple multi-page website using HTML and basic CSS. Each month should have its own webpage featuring a monthly celebration, a short trivia, and a calendar with your classmates' birthdays.
+
+Use HTML and Internal CSS only. Do not use JavaScript, Bootstrap, or external CSS frameworks.
+
+> **Revision note:** The previous version asked for a persistent navigation bar (linking to all 12 months) on every page. This has been removed. Navigation is now handled in only two places:
+> 1. The **Home Page**, which links out to all 12 months.
+> 2. The bottom of each **monthly page**, with Previous / Home / Next buttons only.
+>
+> There is no repeating top menu bar across pages.
+
+## Learning Outcomes
+At the end of this activity, students should be able to:
+- Create a multi-page HTML website.
+- Navigate between webpages using hyperlinks.
+- Create and style tables using CSS.
+- Insert and resize images.
+- Apply basic CSS styling.
+- Organize website files properly.
+- Use relative file paths.
+
+## Project Structure
+```
+Monthly Celebration Calendar/
+│
+├── index.html
+├── january.html
+├── february.html
+├── march.html
+├── april.html
+├── may.html
+├── june.html
+├── july.html
+├── august.html
+├── september.html
+├── october.html
+├── november.html
+├── december.html
+│
+└── images/
+      ├── january.jpg
+      ├── february.jpg
+      ├── ...
+      ├── student1.jpg
+      ├── student2.jpg
+      └── ...
+```
+
+## Step 1 – Create the Project Folder
+- Create a folder named `Monthly Celebration Calendar`.
+- Inside it, create all 13 HTML files listed above.
+- Create an `images` folder and store all banner images and birthday photos inside it.
+
+## Step 2 – Create the Home Page (index.html)
+The Home Page is the main entry point of your website. It must contain:
+- School Name
+- Project Title: Monthly Celebration Calendar
+- Student Name
+- Course & Section
+- A short welcome message (2–3 sentences)
+- **A navigation menu (month grid or list) linking to all twelve months.** This is the *only* place where links to every month appear together.
+
+Example links: `january.html`, `february.html`, etc.
+
+## Step 3 – Create the Monthly Pages
+Create one webpage per month (`january.html` through `december.html`). Every page must follow the same layout:
+
+**A. Header Section**
+- Month Name, Year, and a large banner image representing the month's major celebration.
+- Banner requirements: width 100%, height 250–350px, rounded corners, border.
+
+**B. Monthly Trivia ("Did You Know?")**
+- 3–5 informative sentences about the month's celebration.
+
+**C. Monthly Calendar**
+- An HTML table with 7 columns (Sunday–Saturday), complete dates, borders, colored weekday headers, center-aligned text.
+
+**D. Birthday Entries**
+- For classmates whose birthday falls in that month, place their picture, full name, and "🎂 Birthday" inside the correct date cell.
+- Image requirements: ~70×70px, rounded corners, border.
+
+**E. Bottom Navigation Only**
+- Add three links at the bottom of the page: ⬅ Previous Month, 🏠 Home, ➡ Next Month.
+- Do **not** repeat the full month list/menu here — only these three links.
+
+## Step 4 – Footer
+At the bottom of every page, include:
+- Student Name
+- Course & Section
+- Date Submitted
+
+## CSS Requirements
+Use Internal CSS (`<style>`) only, applying: color, font-family, font-size, font-weight, text-align, background-color, margin, padding, border, border-radius, image width/height/object-fit, table border-collapse/width, and a `:hover` effect.
+
+## Submission Checklist
+- ✅ All 13 HTML files included.
+- ✅ The images folder included with all images displaying correctly.
+- ✅ All hyperlinks work properly.
+- ✅ The Home page links to every month (this is the only full month menu in the site).
+- ✅ Every monthly page has: Header, Banner Image, Trivia, Calendar, Birthday Pictures, Previous/Home/Next links only, Footer.
+- ✅ CSS is placed inside the `<style>` tag.
+- ✅ No repeating top navigation bar appears on any page.
+
+## Grading Rubric (100 Points)
+| Criteria | Points |
+|---|---|
+| Home Page (index.html) | 15 |
+| Complete Monthly Pages (12 Pages) | 40 |
+| Calendar Design and Accuracy | 20 |
+| Birthday Pictures and Correct Placement | 10 |
+| Navigation Links (Home menu + Prev/Home/Next) | 5 |
+| CSS Styling and Creativity | 5 |
+| Code Organization and File Structure | 5 |
+| **Total** | **100** |
+
+## Bonus (+5 Points)
+- Highlight holidays or birthdays using different background colors.
+- Add a hover effect to the calendar cells.
+- Ensure all pages have a consistent design and color theme.
+
+*(The "consistent navigation bar on every page" bonus item has been removed since the top nav bar is no longer part of the design.)*
